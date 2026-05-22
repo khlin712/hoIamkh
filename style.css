@@ -526,37 +526,70 @@ h1 span {
 
   .hero {
     padding: 42px 0 56px;
-    grid-template-columns: minmax(0, 1fr) minmax(156px, 0.72fr);
-    gap: 16px;
+    grid-template-columns: minmax(0, 1fr) minmax(150px, 0.68fr);
+    grid-template-areas:
+      "title visual"
+      "subtitle visual"
+      "statement visual"
+      "intro intro"
+      "tags tags";
+    align-items: start;
+    column-gap: 14px;
+    row-gap: 16px;
+  }
+
+  .hero-copy {
+    display: contents;
   }
 
   h1 {
+    grid-area: title;
     font-size: clamp(2.7rem, 12vw, 54px);
   }
 
   .hero-subtitle {
+    grid-area: subtitle;
+    margin-top: 4px;
     border-radius: 18px;
   }
 
+  .hero-intro {
+    display: contents;
+  }
+
   .hero-intro p {
+    grid-area: intro;
     font-size: 18px;
   }
 
   .hero-statement {
-    font-size: 24px;
-  }
-
-  .hero-tags {
-    gap: 8px;
-  }
-
-  .hero-tags span {
-    padding: 7px 11px;
+    grid-area: statement;
     font-size: 21px;
   }
 
+  .hero-tags {
+    grid-area: tags;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-top: 2px;
+  }
+
+  .hero-tags span {
+    padding: 7px 10px;
+    font-size: clamp(1rem, 4.25vw, 21px);
+    white-space: nowrap;
+  }
+
+  .hero-visual {
+    grid-area: visual;
+    align-self: start;
+    justify-items: end;
+    padding-top: 8px;
+  }
+
   .photo-frame {
-    max-width: 230px;
+    width: min(42vw, 210px);
+    max-width: 210px;
     border-radius: 28px;
     transform: rotate(0.8deg);
   }
