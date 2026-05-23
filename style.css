@@ -562,6 +562,10 @@ h1 span {
     font-size: 18px;
   }
 
+  .hero-intro p + p {
+    margin-top: 24px;
+  }
+
   .hero-statement {
     grid-area: statement;
     font-size: 21px;
