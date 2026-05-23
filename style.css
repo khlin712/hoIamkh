@@ -397,15 +397,36 @@ h1 span {
 }
 
 .service-card h3 {
-  min-height: 86px;
   margin-top: 12px;
   color: var(--ink);
   font-size: 1.38rem;
 }
 
 .service-card > p:not(.service-kicker) {
-  margin: 18px 0 30px;
+  margin: 14px 0 0;
   color: var(--muted);
+}
+
+.service-card h3 + p {
+  margin-top: 10px;
+}
+
+.service-card > p:not(.service-kicker):last-of-type {
+  margin-bottom: 30px;
+}
+
+.service-card strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.service-card .service-detail {
+  font-size: 16px;
+}
+
+.service-card .service-disclaimer {
+  font-size: 10px;
+  line-height: 1.7;
 }
 
 .button {
@@ -568,7 +589,7 @@ h1 span {
 
   .hero-statement {
     grid-area: statement;
-    font-size: 21px;
+    font-size: 24px;
   }
 
   .hero-tags {
